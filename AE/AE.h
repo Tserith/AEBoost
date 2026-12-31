@@ -43,18 +43,18 @@ typedef ObjectData* (__thiscall* GET_OBJECT_FUNC)(u32* Id);
 
 // these values will need to be updated for every build of the client
 // until I'm not lazy enough to actually write heuristics
-#define VERSION "1.1.6"
-#define AE_BUILD 228
-#define GLOBAL_PTR (uint8_t**)0x747D50 // after ref to string containing "Launching"
-#define GLOBAL_SPELLS (Spells**)0x7A8950 // passed to rune function
-#define GLOBAL_MANAGER (ObjectDataManager**)0x747F14 // a few lines above "Send frequency" string
-#define GLOBAL_ITEMS (Items**)0x7A88C0 // right above "Initialized Spell Manager" string
-#define GLOBAL_GET_OBJECT (GET_OBJECT_FUNC)0x408DF0 // called at end of case with "NMSG_TARGET_HEALTH" string
+#define VERSION "1.1.7"
+#define AE_BUILD 241
+#define GLOBAL_PTR (uint8_t**)0x74B010 // after ref to string containing "Launching"
+#define GLOBAL_SPELLS (Spells**)0x7ABC3C // passed to rune function
+#define GLOBAL_MANAGER (ObjectDataManager**)0x74B1D4 // a few lines above "Send frequency" string
+#define GLOBAL_ITEMS (Items**)0x7ABBAC // right above "Initialized Spell Manager" string
+#define GLOBAL_GET_OBJECT (GET_OBJECT_FUNC)0x408B30 // called at end of case with "NMSG_TARGET_HEALTH" string
 #define XOR_KEY_OFFSET 0x4004C // offset used for key in xor function that calls net
-#define GLOBAL_CHAT (ChatManager**)0xB3FBD8 // a bit above "%s has died!\n" string
+#define GLOBAL_CHAT (ChatManager**)0xB42EC8 // a bit above "%s has died!\n" string
 #define GLOBAL_PTR_KEY_OFFSET 0x14
-#define SEND_IAT_ENTRY 15
-#define RECV_IAT_ENTRY 4
+#define SEND_IAT_ENTRY 4
+#define RECV_IAT_ENTRY 1
 #define RUNE_TYPE_OFFSET 0x5AC
 
 #pragma pack(push, 1)
